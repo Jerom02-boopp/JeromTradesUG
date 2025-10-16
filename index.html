@@ -1,0 +1,236 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jerom Trades | Trade Smarter, Not Harder</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --header-color: #375a7f; /* Blue Grey darker 25% */
+      --footer-color: #1f7a3a; /* Green accent darker 40% */
+      --page-bg: #b8860b;      /* Gold accent darker 25% */
+      --accent-gold: #d4af37;
+    }
+    body {
+      margin: 0;
+      font-family: "Montserrat", sans-serif;
+      background: radial-gradient(circle at top left, #0d0d0d 0%, #1a1a1a 100%);
+      color: #fff;
+    }
+    header {
+      background-color: var(--header-color);
+      padding: 1rem 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.4);
+    }
+    header h1 {
+      color: var(--accent-gold);
+      font-size: 1.8rem;
+      margin: 0;
+    }
+    nav a {
+      color: #fff;
+      margin-left: 1.5rem;
+      text-decoration: none;
+      font-weight: 600;
+    }
+    nav a:hover {
+      text-decoration: underline;
+    }
+    .hero {
+      text-align: center;
+      padding: 5rem 1rem;
+      background: linear-gradient(135deg, rgba(212,175,55,0.05), rgba(255,255,255,0.02));
+    }
+    .hero h2 {
+      font-size: 3rem;
+      color: var(--accent-gold);
+      margin-bottom: 1rem;
+    }
+    .hero p {
+      max-width: 700px;
+      margin: 0 auto 2rem;
+      color: #ddd;
+    }
+    .btn {
+      display: inline-block;
+      background: var(--accent-gold);
+      color: #0b0b0b;
+      padding: 0.8rem 1.6rem;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: 600;
+      margin: 0.3rem;
+    }
+    .section {
+      padding: 3rem 2rem;
+      max-width: 1100px;
+      margin: auto;
+    }
+    .section h2 {
+      color: var(--accent-gold);
+      font-size: 2rem;
+      border-bottom: 2px solid rgba(255,255,255,0.1);
+      padding-bottom: 0.5rem;
+      margin-bottom: 1.5rem;
+    }
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1.5rem;
+    }
+    .card {
+      background: rgba(255,255,255,0.05);
+      padding: 1.5rem;
+      border-radius: 10px;
+      border: 1px solid rgba(255,255,255,0.08);
+    }
+    .card h3 {
+      margin: 0 0 0.5rem;
+      color: var(--accent-gold);
+    }
+    .card ul {
+      list-style: disc;
+      padding-left: 1.5rem;
+      color: #ccc;
+    }
+    footer {
+      background-color: var(--footer-color);
+      color: #fff;
+      text-align: center;
+      padding: 1.5rem;
+      font-size: 0.9rem;
+    }
+    footer a { color: #fff; text-decoration: none; }
+    footer a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div>
+      <h1>Jerom Trades</h1>
+      <small>Trade Smarter, Not Harder</small>
+    </div>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#services">Services</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero" id="home">
+    <h2>Trade Smarter, Not Harder</h2>
+    <p>Welcome to <strong>Jerom Trades</strong> — your trusted source for Mentorship, Signals, and High Frequency Bots. Unlock your full trading potential today.</p>
+    <a href="#services" class="btn">Explore Services</a>
+    <a href="mailto:jeromTrades01@gmail.com" class="btn">Contact Us</a>
+  </section>
+
+  <section class="section" id="services">
+    <h2>Mentorship Programs</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>3 Month Mentorship</h3>
+        <p><strong>$60</strong></p>
+        <ul>
+          <li>Live coaching</li>
+          <li>Strategy reviews</li>
+          <li>Bot setup support</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>6 Month Mentorship</h3>
+        <p><strong>$120</strong></p>
+        <ul>
+          <li>Advanced automation</li>
+          <li>Prop-firm preparation</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Physical Mentorship</h3>
+        <p><strong>$200</strong></p>
+        <ul>
+          <li>In-person coaching</li>
+          <li>Hands-on bot coding</li>
+          <li>Live trading sessions</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2>Signals</h2>
+    <div class="cards">
+      <div class="card"><h3>Monthly</h3><p><strong>$15</strong></p></div>
+      <div class="card"><h3>3 Months</h3><p><strong>$30</strong></p></div>
+      <div class="card"><h3>6 Months</h3><p><strong>$60</strong></p></div>
+      <div class="card"><h3>Yearly</h3><p><strong>$120</strong></p></div>
+      <div class="card"><h3>Lifetime</h3><p><strong>$200</strong></p></div>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2>High Frequency Bot Packages</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>Venom 2.0</h3>
+        <p><strong>$100</strong></p>
+        <ul>
+          <li>MT5 ready</li>
+          <li>HFT logic</li>
+          <li>Support included</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Venom 3.0</h3>
+        <p><strong>$150</strong></p>
+        <ul>
+          <li>Enhanced filters</li>
+          <li>Priority support</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2>Comprehensive Forex Guide (PDF)</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>Forex Trading Guide</h3>
+        <p><strong>$20</strong></p>
+        <ul>
+          <li>Beginner to Advanced</li>
+          <li>Charts & Examples</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="contact">
+    <h2>Contact</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>WhatsApp</h3>
+        <p><a href="https://wa.me/256755353497" target="_blank">+256755353497</a></p>
+      </div>
+      <div class="card">
+        <h3>Alternate WhatsApp</h3>
+        <p><a href="https://wa.me/256775158956" target="_blank">+256775158956</a></p>
+      </div>
+      <div class="card">
+        <h3>Email</h3>
+        <p><a href="mailto:jeromTrades01@gmail.com">jeromTrades01@gmail.com</a></p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    © 2025 Jerom Trades — Trade Smarter, Not Harder<br>
+    Contacts: +256755353497 • +256775158956 • <a href="mailto:jeromTrades01@gmail.com">jeromTrades01@gmail.com</a>
+  </footer>
+
+</body>
+</html>
